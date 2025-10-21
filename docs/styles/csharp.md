@@ -3,7 +3,7 @@
 ## Documentation
 
  - Every class should have a comment that explains what it represents in the domain
- - Every method should have a comment that explains what it does and what it returns
+ - No comments on methods
  - No comments on properties
 
 ## 📂 File Organization

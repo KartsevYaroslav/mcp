@@ -1,5 +1,6 @@
 using Microsoft.EntityFrameworkCore;
 using cassini.EF;
+using cassini.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,6 +11,9 @@ builder.Services.AddOpenApi();
 // Add DbContext
 builder.Services.AddDbContext<CassiniContext>(options =>
 	options.UseSqlite(builder.Configuration.GetConnectionString("CassiniDatabase")));
+
+// Add CSV Import Service
+builder.Services.AddScoped<CsvImportService>();
 
 var app = builder.Build();
 
