@@ -1,5 +1,6 @@
 .DS_Store
 # Build results
+Data/
 [Dd]ebug/
 [Dd]ebugPublic/
 [Rr]elease/
