@@ -18,6 +18,8 @@ ALWAYS use descriptive emoji with markdown docs.
 
 Don't embellish or fill in gaps, ALWAYS use facts. Don't act effusive or overly positive. Just be direct.
 
+for code style guidelines, see folder 'docs/styles'
+
 ## Closing iterations
 
 Don't close an iteration until I tell you to.
