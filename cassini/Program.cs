@@ -1,8 +1,15 @@
+using Microsoft.EntityFrameworkCore;
+using cassini.EF;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+
+// Add DbContext
+builder.Services.AddDbContext<CassiniContext>(options =>
+	options.UseSqlite(builder.Configuration.GetConnectionString("CassiniDatabase")));
 
 var app = builder.Build();
 
