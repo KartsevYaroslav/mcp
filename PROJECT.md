@@ -105,11 +105,27 @@ cassini/                    # Existing C# Web API project
 
 ## 🚀 **Development Phases**
 
+### **Phase 0: Planning** (Completed ✅)
+- Step 1: Analyze project requirements and define core capabilities
+- Step 2: Design MCP server architecture and technical approach
+
 ### **Phase 1: Foundation** (Days 1-2)
-- Enhance existing C# Web API project with required packages
-- Create Entity Framework models and SQLite schema
-- Implement CSV import with CsvHelper for proper parsing
-- Basic data validation and error handling
+
+#### **Setup & Dependencies** (Steps 3-6)
+- Step 3: Add Entity Framework Core packages (Sqlite, Design, Tools)
+- Step 4: Add data processing packages (CsvHelper, FluentValidation)
+- Step 5: Add logging packages (Serilog.AspNetCore, Sinks)
+- Step 6: Create project folder structure (Controllers, Models, Data, DTOs, Services, Validators)
+
+#### **Data Layer Implementation** (Steps 7-11)
+- Step 7: Create Entity Framework models (Observation, Team, Target, SpassType)
+- Step 8: Create CassiniDbContext with DbSet properties and configure relationships
+- Step 9: Create and run EF migration to generate SQLite database schema
+- Step 10: Implement CSV import service using CsvHelper to populate database
+- Step 11: Add CSV validation and error handling for import process
+
+#### **Infrastructure** (Step 12)
+- Step 12: Configure Serilog logging in Program.cs and appsettings.json
 
 ### **Phase 2: Core APIs** (Days 3-4)
 - Implement primary API controllers for querying observations
