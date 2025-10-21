@@ -10,11 +10,11 @@ I want to move very slowly, with one change being a single git commit, one itera
 
 DO NOT use the models in the `/Models` directory, except for reference. They are not EF models. The EF models will be generated in the `/EF` directory when the time comes.
 
+For adding packages, ALWAYS use cli instread of editing the .csproj file directly.
+
 ALWAYS use descriptive emoji with markdown docs.
 
 Don't embellish or fill in gaps, ALWAYS use facts. Don't act effusive or overly positive. Just be direct.
-
-Always add comments and documentation to generated code. Classes and methods ONLY.
 
 ## Closing iterations
 
