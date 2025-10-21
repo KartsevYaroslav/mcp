@@ -12,6 +12,8 @@ DO NOT use the models in the `/Models` directory, except for reference. They are
 
 For adding packages, ALWAYS use cli instread of editing the .csproj file directly.
 
+build project after each step to ensure no errors.
+
 ALWAYS use descriptive emoji with markdown docs.
 
 Don't embellish or fill in gaps, ALWAYS use facts. Don't act effusive or overly positive. Just be direct.
